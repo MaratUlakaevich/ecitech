@@ -18,14 +18,14 @@ const STEPS_EN = [
   "You describe the part of the business that costs you the most time or money.",
   "We tell you plainly whether AI is the right tool, or whether something simpler will do.",
   "If it's a fit, we scope a five-day audit on the call. If not, we point you elsewhere.",
-  "No deck, no pitch. Engagements start at $10,000.",
+  "No deck, no pitch. The price depends on the scope, and we name it before work starts.",
 ];
 
 const STEPS_AR = [
   "تخبروننا بالجزء من العمل الذي يكلّفكم أكثر وقت أو مال.",
   "نقول لكم بوضوح هل الذكاء الاصطناعي هو الأداة المناسبة، أم أن حلًا أبسط يكفي.",
   "إن كان مناسبًا، نحدد نطاق تقييم مدته خمسة أيام خلال المكالمة نفسها. وإن لم يكن، نرشدكم إلى الجهة المناسبة.",
-  "بلا عروض تقديمية ولا محاولات بيع. تبدأ المشاريع من 10,000 دولار.",
+  "بلا عروض تقديمية ولا محاولات بيع. يعتمد السعر على نطاق العمل، ونحدده قبل بدء العمل.",
 ];
 
 const FinalCTA: FC<{ locale?: Locale }> = ({ locale = "en" }) => {

@@ -39,7 +39,7 @@ const T = {
           "English, Arabic and Russian, RTL-ready",
         ],
         duration: "8–16 weeks",
-        price: "$10,000",
+        price: "",
       },
       {
         slug: "mobile",
@@ -55,7 +55,7 @@ const T = {
           "Crash and usage analytics from day one",
         ],
         duration: "10–20 weeks",
-        price: "$10,000",
+        price: "",
       },
     ] as Kind[],
     stepsH: "How a project runs",
@@ -66,10 +66,10 @@ const T = {
       ["Launch", "Release to production and the stores, with analytics, monitoring and a handover."],
       ["Grow", "Support and new features on a monthly plan, driven by what users do in the app."],
     ],
-    priceA: "Engagements start at ",
-    priceB: "$10,000",
+    priceA: "Pricing is ",
+    priceB: "per project, not per hour",
     priceBody:
-      "We price per project, not per hour, and name the exact amount before work starts. The price covers design, development, testing and launch.",
+      "We name the exact amount before work starts. The price covers design, development, testing and launch.",
     tiers: [] as { name: string; what: string; price: string; time: string }[],
     back: "All services",
   },
@@ -96,7 +96,7 @@ const T = {
           "العربية والإنجليزية والروسية، جاهزة للكتابة من اليمين إلى اليسار",
         ],
         duration: "8–16 أسبوعًا",
-        price: "10,000 دولار",
+        price: "",
       },
       {
         slug: "mobile",
@@ -112,7 +112,7 @@ const T = {
           "تحليلات الأعطال والاستخدام من اليوم الأول",
         ],
         duration: "10–20 أسبوعًا",
-        price: "10,000 دولار",
+        price: "",
       },
     ] as Kind[],
     stepsH: "كيف يسير المشروع",
@@ -123,10 +123,10 @@ const T = {
       ["الإطلاق", "النشر على الخوادم وفي متاجر التطبيقات، مع التحليلات والمراقبة وتسليم الصلاحيات."],
       ["النمو", "دعم وميزات جديدة بخطة شهرية، بناءً على ما يفعله المستخدمون في التطبيق."],
     ],
-    priceA: "تبدأ المشاريع من ",
-    priceB: "10,000 دولار",
+    priceA: "التسعير ",
+    priceB: "لكل مشروع، لا بالساعة",
     priceBody:
-      "نسعّر لكل مشروع، لا بالساعة، ونحدد المبلغ الدقيق قبل بدء العمل. يشمل السعر التصميم والتطوير والاختبار والإطلاق.",
+      "نحدد المبلغ الدقيق قبل بدء العمل. يشمل السعر التصميم والتطوير والاختبار والإطلاق.",
     tiers: [] as { name: string; what: string; price: string; time: string }[],
     back: "جميع الخدمات",
   },
@@ -181,10 +181,12 @@ export default function AppsContent({ locale }: { locale: Locale }) {
                   <div className="mono-eyebrow mb-1">{t.timeline}</div>
                   <div className="text-[15px] text-ink-800">{kind.duration}</div>
                 </div>
-                <div className="lg:mt-6">
-                  <div className="mono-eyebrow mb-1">{t.from}</div>
-                  <div className="text-[15px] text-ink-800 tabular-nums">{kind.price}</div>
-                </div>
+                {kind.price && (
+                  <div className="lg:mt-6">
+                    <div className="mono-eyebrow mb-1">{t.from}</div>
+                    <div className="text-[15px] text-ink-800 tabular-nums">{kind.price}</div>
+                  </div>
+                )}
               </div>
 
               <div>

@@ -24,12 +24,12 @@ const T = {
     auditLink: "How the audit works",
     auditTitle: ["AI Readiness", "Audit"],
     auditBody:
-      "Five days with one senior engineer. You get three pilots scoped with expected ROI, in a fifteen-page report written for the people who sign off. Fixed fee of $3,000, no obligation to continue.",
+      "Five days with one senior engineer. You get three pilots scoped with expected ROI, in a fifteen-page report written for the people who sign off. Fixed fee, agreed before the work starts, no obligation to continue.",
     timeline: "Typical timeline",
-    priceA: "Engagements start at ",
-    priceB: "$10,000",
+    priceA: "Pricing is ",
+    priceB: "per project, not per hour",
     priceBody:
-      "We price per project, not per hour. Every engagement begins with the fixed-fee audit ($3,000), and you keep the plan whether or not you continue. Bilingual English and Arabic delivery is included where the scope needs it.",
+      "We name the exact amount before work starts. Every engagement begins with the fixed-fee audit, and you keep the plan whether or not you continue. Bilingual English and Arabic delivery is included where the scope needs it.",
     tiers: [] as { name: string; what: string; price: string; time: string }[],
     extras: "",
     appsEyebrow: "Also",
@@ -90,12 +90,12 @@ const T = {
     auditLink: "كيف يتم التقييم",
     auditTitle: ["تقييم الجاهزية", "للذكاء الاصطناعي"],
     auditBody:
-      "خمسة أيام مع مهندس خبير واحد. تحصلون على ثلاثة مشاريع تجريبية محددة النطاق مع العائد المتوقع، في تقرير من خمس عشرة صفحة مكتوب لأصحاب القرار. بسعر ثابت قدره 3,000 دولار، ودون التزام بالمتابعة.",
+      "خمسة أيام مع مهندس خبير واحد. تحصلون على ثلاثة مشاريع تجريبية محددة النطاق مع العائد المتوقع، في تقرير من خمس عشرة صفحة مكتوب لأصحاب القرار. بسعر ثابت يُحدَّد قبل بدء العمل، ودون التزام بالمتابعة.",
     timeline: "المدة المعتادة",
-    priceA: "تبدأ المشاريع من ",
-    priceB: "10,000 دولار",
+    priceA: "التسعير ",
+    priceB: "لكل مشروع، لا بالساعة",
     priceBody:
-      "نسعّر لكل مشروع، لا بالساعة. يبدأ كل مشروع بتقييم بسعر ثابت (3,000 دولار)، والخطة تبقى لكم سواء أكملتم معنا أم لا. التسليم باللغتين العربية والإنجليزية مشمول عندما يتطلب النطاق ذلك.",
+      "نحدد المبلغ الدقيق قبل بدء العمل. يبدأ كل مشروع بتقييم بسعر ثابت، والخطة تبقى لكم سواء أكملتم معنا أم لا. التسليم باللغتين العربية والإنجليزية مشمول عندما يتطلب النطاق ذلك.",
     tiers: [] as { name: string; what: string; price: string; time: string }[],
     extras: "",
     appsEyebrow: "أيضًا",

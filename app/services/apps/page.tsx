@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import AppsContent from "../../../components/pages/AppsContent";
 
 const description =
-  "Web apps and mobile apps for iOS and Android: client portals, internal systems, subscription products. Fixed price per project, from $10,000.";
+  "Web apps and mobile apps for iOS and Android: client portals, internal systems, subscription products. Fixed price per project.";
 
 export const metadata: Metadata = {
   title: "Web and mobile app development — ECITech",

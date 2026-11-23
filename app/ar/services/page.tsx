@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import ServicesContent from "@/components/pages/ServicesContent";
 
 const description =
-  "المواقع، وأتمتة العمليات، وتكامل الذكاء الاصطناعي كمسار واحد: ثلاث طبقات، ولكل منها نطاق ثابت. تبدأ المشاريع من 10,000 دولار.";
+  "المواقع، وأتمتة العمليات، وتكامل الذكاء الاصطناعي كمسار واحد: ثلاث طبقات، ولكل منها نطاق ثابت.";
 
 export const metadata: Metadata = {
   title: "الخدمات — ECITech",

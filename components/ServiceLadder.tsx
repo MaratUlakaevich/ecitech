@@ -9,9 +9,8 @@ import type { FC } from "react";
  * horizontal composition: roman numeral, big serif tier name, body
  * copy, included list, "Read more" link.
  *
- * Pricing is intentionally NOT shown here (per the project
- * pricing-hidden decision). "Engagements start at $10k" lives in the
- * closing section and on /services.
+ * Pricing is intentionally NOT shown anywhere on the site (no amounts in copy
+ * or metadata); the price is named per project before work starts.
  */
 import { book } from "@/lib/site";
 import { href, type Locale } from "@/lib/i18n";

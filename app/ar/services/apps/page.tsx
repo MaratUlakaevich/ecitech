@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import AppsContent from "@/components/pages/AppsContent";
 
 const description =
-  "تطبيقات ويب وتطبيقات جوال لنظامي iOS وAndroid: بوابات العملاء، والأنظمة الداخلية، ومنتجات الاشتراك. سعر ثابت لكل مشروع، يبدأ من 10,000 دولار.";
+  "تطبيقات ويب وتطبيقات جوال لنظامي iOS وAndroid: بوابات العملاء، والأنظمة الداخلية، ومنتجات الاشتراك. سعر ثابت لكل مشروع.";
 
 export const metadata: Metadata = {
   title: "تطوير تطبيقات الويب والجوال — ECITech",
