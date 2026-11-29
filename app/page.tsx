@@ -23,9 +23,9 @@ import EditorialFooter from "../components/EditorialFooter";
 
 export const metadata: Metadata = {
   title:
-    "ECITech — Websites, apps, automation and AI integration",
+    "ECITech — Websites, apps, automation and AI",
   description:
-    "ECITech is an independent digital studio. We build websites, web and mobile apps, workflow automation, and AI integration for mid-market businesses. Built by engineers who shipped for BCG Gamma, Juniper Networks, Cisco, and Google.",
+    "ECITech is an independent digital studio in Riyadh. We build websites and web and mobile apps, automate work and run operations with AI for mid-market businesses. Engineers who have worked with BCG Gamma, Juniper, Cisco, and Google.",
   keywords: [
     "ECITech",
     "boutique digital studio",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   ],
   metadataBase: new URL("https://ecitech.online"),
   openGraph: {
-    title: "ECITech — Sites · Apps · Automation · AI Integration",
+    title: "ECITech — Sites · Apps · Automation · AI",
     description:
       "An independent digital studio for mid-market teams.",
     url: "https://ecitech.online",
@@ -60,7 +60,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "ECITech — Sites · Apps · Automation · AI Integration",
+    title: "ECITech — Sites · Apps · Automation · AI",
     description:
       "Independent digital studio. Built by engineers who shipped for BCG Gamma, Juniper, Cisco, and Google.",
     images: ["/img/og/default.png"],

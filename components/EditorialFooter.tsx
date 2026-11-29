@@ -22,7 +22,7 @@ const COPY = {
       { href: "/services#audit", label: "AI Readiness Audit" },
       { href: "/services#sites", label: "Sites" },
       { href: "/services#automation", label: "Automation" },
-      { href: "/services#integration", label: "Integration" },
+      { href: "/services#integration", label: "AI" },
       { href: "/services/apps", label: "Web and mobile apps" },
     ],
     studio: [

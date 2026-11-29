@@ -15,10 +15,10 @@ const T = {
     h1b: "Very different",
     h1c: " markets.",
     lead:
-      "Built by our team for a floral boutique, a perfume house, a B2B software product, a plastic surgeon, a Saudi construction firm, a beachfront residence in Ras Al Khaimah, a Riyadh marketing agency, a touring DJ, a cultural venue, a mineral-water producer, a strategy advisory, and a design service.",
+      "We have delivered projects for a floral boutique, a perfume house, a B2B software product, a medical clinic, a Saudi construction firm, a beachfront residential project in Ras Al Khaimah, a Riyadh marketing agency, a touring DJ, a cultural space, a mineral water brand, a strategy consultancy, and a design service.",
     all: "All projects",
-    nextA: "A thirteenth project is the one we’d ",
-    nextB: "build with you.",
+    nextA: "The thirteenth project is ",
+    nextB: "yours.",
   },
   ar: {
     crumbs: ["الرئيسية", "أعمالنا"],

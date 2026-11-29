@@ -16,7 +16,7 @@ const T = {
     h1c: " the most.",
     lead:
       "Pick a time for a thirty-minute call, or write a few lines below. Either way you hear back within 15 minutes. If we’re not the right fit, we’ll say so and point you to someone who is.",
-    bookH: "Book a 30-minute intro call.",
+    bookH: "Book a 30-minute discovery call.",
     bookP:
       "No deck, no pitch. We talk through the problem and decide together whether the next step is a five-day audit or a polite goodbye.",
     writeH: "Or write us a few lines.",

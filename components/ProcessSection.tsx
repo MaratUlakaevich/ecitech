@@ -18,27 +18,27 @@ type Step = {
 const STEPS_EN: Step[] = [
   {
     number: "I",
-    title: "Brief",
+    title: "Discovery",
     body:
-      "A 30-minute call. We find out what is actually broken, and whether AI is the right tool. If it isn't, we say so.",
+      "A 30-minute call to understand what your company needs, what is holding its work back and where it can grow. Then we pick the layer that fits: a website, automation or AI.",
   },
   {
     number: "II",
     title: "Sprint",
     body:
-      "Fixed scope, fixed fee, weekly demos. Marat builds it himself, or with one specialist from the network when the project needs it.",
+      "A defined scope and a fixed fee, with a weekly demo of what is done. Specialist engineers deliver the project.",
   },
   {
     number: "III",
     title: "Launch",
     body:
-      "Deploy on Vercel, hand over the keys, train the team that will live with the system after we leave.",
+      "We deploy the system on Vercel, hand over full access and train your team to use it once the project is done.",
   },
   {
     number: "IV",
     title: "Operate",
     body:
-      "Optional. A small monthly retainer for the people who'd rather not think about hosting, edits, and the next AI model release.",
+      "An optional monthly service for those who would rather not think about hosting, edits and keeping up with new AI updates.",
   },
 ];
 
@@ -80,13 +80,13 @@ const ProcessSection: FC<{ locale?: Locale }> = ({ locale = "en" }) => {
       <div className="max-w-[1480px] mx-auto px-5 sm:px-8 lg:px-14 py-20 lg:py-32">
         <div className="grid lg:grid-cols-[1fr_600px] gap-8 lg:gap-14 mb-14 lg:mb-20 items-end">
           <h2 className="display text-[40px] sm:text-[60px] lg:text-[80px] text-ink-900 leading-[0.95]">
-            {ar ? "أربع خطوات واضحة،" : "Four steps."}<br />
-            {ar ? "نضعها بين أيديكم قبل أن يبدأ العمل." : "Same order every time."}
+            {ar ? "أربع خطوات واضحة،" : "Four clear steps,"}<br />
+            {ar ? "نضعها بين أيديكم قبل أن يبدأ العمل." : "in your hands before work begins."}
           </h2>
           <p className="text-[17px] lg:text-[18px] leading-[1.65] text-ink-700 max-w-reading">
             {ar
               ? "بلا ورش عمل مطوّلة ولا عروض تقديمية. المسار ثابت في كل مشروع، ولا يتغير فيه إلا حجم العمل داخل كل خطوة."
-              : "No discovery workshops, no pitch decks. Every engagement follows the same four steps in the same order. Only the scope inside each one changes."}
+              : "No long workshops, no pitch decks. The path is the same on every project; only the amount of work inside each step changes."}
           </p>
         </div>
 
@@ -139,7 +139,7 @@ const ProcessSection: FC<{ locale?: Locale }> = ({ locale = "en" }) => {
                 </>
               ) : (
                 <>
-                  We don&apos;t <span className="display-italic text-copper-500">&ldquo;add AI&rdquo;</span> to your business. We take the repetitive work off your team&apos;s week.
+                  We don&apos;t <span className="display-italic text-copper-500">&ldquo;add AI&rdquo;</span> to your business just to keep up. We take the repetitive work that eats your team&apos;s time every week off their plate.
                 </>
               )}
             </p>
@@ -148,7 +148,7 @@ const ProcessSection: FC<{ locale?: Locale }> = ({ locale = "en" }) => {
           <p className="text-[16px] leading-[1.7] text-ink-700 max-w-reading">
             {ar
               ? "الأدوات اليوم متاحة للجميع، أما حسن الاختيار فليس كذلك: أن تعرف أي ثلاثين بالمئة من العمل تستحق الأتمتة، وأي سبعين بالمئة يجب أن تبقى كما هي."
-              : "The tools are a commodity now. The judgement is not: which thirty per cent of a business to automate, and which seventy per cent to leave alone."}
+              : "The tools are available to everyone now. Choosing well is not: knowing which thirty per cent of the work deserves automation, and which seventy per cent should stay as it is."}
           </p>
           <figcaption className="mt-6 flex items-center gap-3 text-[14px] text-ink-500">
             <span className="w-4 h-px bg-ink-400" aria-hidden="true"></span>

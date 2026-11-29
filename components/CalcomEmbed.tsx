@@ -30,7 +30,7 @@ export default function CalcomEmbed({
   locale = "en",
 }: CalcomEmbedProps) {
   const ar = locale === "ar";
-  const frameTitle = title ?? (ar ? "احجز مكالمة استكشافية مدتها 30 دقيقة" : "Book a 30-minute intro call");
+  const frameTitle = title ?? (ar ? "احجز مكالمة استكشافية مدتها 30 دقيقة" : "Book a 30-minute discovery call");
   const url = resolveCalUrl(link);
   const src = `${url}${url.includes("?") ? "&" : "?"}embed=true`;
 

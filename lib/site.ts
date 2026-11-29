@@ -5,7 +5,7 @@ import type { Locale } from "./i18n";
  * One label per intent: every "book a call" CTA uses BOOK_LABEL.
  */
 export const BOOK_HREF = "/contact#book";
-export const BOOK_LABEL = "Book an intro call";
+export const BOOK_LABEL = "Book a discovery call";
 export const CONTACT_EMAIL = "hello@ecitech.online";
 /** Working Telegram account for enquiries (both locales). */
 export const TELEGRAM = { handle: "@maratulakaev", href: "https://t.me/maratulakaev" } as const;

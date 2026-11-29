@@ -41,7 +41,7 @@ export const CASES: Case[] = [
     brand: "Pompon",
     emphasis: "Pompon",
     story:
-      "Online flower shop for a Dubai boutique. English, Arabic and Russian catalog, sizes per bouquet, Stripe checkout and an order desk for the team.",
+      "E-commerce site for a Dubai flower shop: a catalog in English, Arabic and Russian, several sizes per bouquet, Stripe payment and an order dashboard for the team.",
     stack: "Next.js, Supabase, Stripe",
     ar: {
       niche: "متجر زهور، دبي",
@@ -58,7 +58,7 @@ export const CASES: Case[] = [
     brand: "Bait Al Choki",
     emphasis: "Choki",
     story:
-      "E-commerce for a Dubai perfume house: body creams and home oud. Film-led hero, EN/AR/RU with full RTL, Stripe or cash on delivery, an admin for the owner.",
+      "E-commerce site for a Dubai perfume house: body creams and oud. A video at the top of the home page, three languages (English, Arabic and Russian) with full right-to-left support, Stripe or cash on delivery, and an admin dashboard for the owner.",
     stack: "Next.js, Supabase, Stripe",
     ar: {
       niche: "دار عطور، دبي",
@@ -75,7 +75,7 @@ export const CASES: Case[] = [
     brand: "Relate Business",
     emphasis: "Business",
     story:
-      "ERP for service companies: tasks, time tracking, invoicing and CRM in one database, so every task knows its client, its hours and its cost.",
+      "ERP for service companies that brings tasks, time tracking, invoicing and CRM into one database, so every task is tied to its client, its hours and its cost.",
     stack: "Next.js, NestJS, Postgres",
     ar: {
       niche: "نظام ERP سحابي",
@@ -90,7 +90,7 @@ export const CASES: Case[] = [
     niche: "Medical practice",
     brand: "Aida Isaeva",
     story:
-      "Editorial portfolio for a plastic surgeon. Restrained typography, monochrome photography, trust before motion.",
+      "A calm introductory site for a medical clinic: elegant type and black-and-white photography.",
     stack: "Next.js, Vercel",
     ar: {
       niche: "عيادة طبية",
@@ -106,7 +106,7 @@ export const CASES: Case[] = [
     niche: "Construction, KSA",
     brand: "Investment Floors",
     story:
-      "Bilingual EN + AR landing for a Saudi contracting firm. Featured project gallery and a services taxonomy written for enterprise buyers.",
+      "A landing page in English and Arabic for a Saudi contracting company: a gallery of key projects and services organised in language that speaks to enterprise clients.",
     stack: "Next.js, Vercel, EN/AR",
     ar: {
       niche: "مقاولات، السعودية",
@@ -122,7 +122,7 @@ export const CASES: Case[] = [
     niche: "Cultural space",
     brand: "Zerno",
     story:
-      "A museum, restaurant and master-class venue in one. Long-form bread-and-history hero, three halls, a single ticket flow.",
+      "A site for a museum, restaurant and workshops under one roof: a long home page on the history of bread, an introduction to the three halls, and a single path to buy tickets.",
     stack: "Next.js, Vercel",
     ar: {
       niche: "مساحة ثقافية",
@@ -138,7 +138,7 @@ export const CASES: Case[] = [
     niche: "Real estate, UAE",
     brand: "Soléva",
     story:
-      "Sales landing for beachfront residences on Al Marjan Island, Ras Al Khaimah. Unit types with starting prices, the payment plan, and every enquiry routed to WhatsApp or a price request.",
+      "A sales page for a beachfront residential project on Al Marjan Island, Ras Al Khaimah: unit types, starting prices and the payment plan, with every enquiry going to WhatsApp or a quote request.",
     stack: "Next.js, Vercel",
     ar: {
       niche: "عقارات، الإمارات",
@@ -153,7 +153,7 @@ export const CASES: Case[] = [
     niche: "Marketing agency, KSA",
     brand: "OGP Digital",
     story:
-      "Arabic-first site for a Riyadh performance-marketing agency, with an English version. Services, method and results, a live growth calculator, and leads straight into WhatsApp.",
+      "A site in Arabic, with an English version, for a Riyadh performance-marketing agency: services, method and results, an interactive growth calculator, and leads straight into WhatsApp.",
     stack: "Next.js, AR/EN",
     ar: {
       niche: "وكالة تسويق، السعودية",
@@ -169,7 +169,7 @@ export const CASES: Case[] = [
     brand: "DJ Tallamie",
     emphasis: "Tallamie",
     story:
-      "Personal brand for an international DJ. Booking form, set archive with waveform players, press kit.",
+      "A personal site for a touring DJ: a booking form, a set archive with audio players, and a press kit.",
     stack: "Next.js, Vercel, custom domain",
     ar: {
       niche: "موقع منسّق موسيقي",
@@ -186,7 +186,7 @@ export const CASES: Case[] = [
     brand: "48/лого",
     emphasis: "48",
     story:
-      "Productized logo design: brief, AI generation, designer polish, delivery in 48 hours. Prices shown up front at the entry tier.",
+      "A site for a logo design service: AI-made logos under a designer's supervision, delivered in 48 hours, with prices shown from the start.",
     stack: "Next.js, Vercel",
     ar: {
       niche: "خدمة تصميم",
@@ -201,7 +201,7 @@ export const CASES: Case[] = [
     niche: "Strategy consulting",
     brand: "GBS",
     story:
-      "Multi-page corporate site for a strategy advisory firm. Service taxonomy, leadership grid, gated case studies.",
+      "A multi-page corporate site for a strategy consultancy: a clear service structure, the partner team, and case studies on request.",
     stack: "Next.js, Vercel",
     ar: {
       niche: "استشارات استراتيجية",
@@ -217,7 +217,7 @@ export const CASES: Case[] = [
     brand: "ERA",
     emphasis: "ERA",
     story:
-      "Manufacturer site with a bilingual catalog, distributor portal, and contact routing into national sales.",
+      "A site for a beverage manufacturer with a bilingual catalog, a distributor portal, and enquiries routed to the sales team.",
     stack: "Next.js, Vercel, custom domain",
     ar: {
       niche: "مصنع مشروبات",

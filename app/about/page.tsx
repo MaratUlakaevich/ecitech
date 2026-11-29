@@ -4,7 +4,7 @@ import AboutContent from "../../components/pages/AboutContent";
 export const metadata: Metadata = {
   title: "Studio — ECITech",
   description:
-    "ECITech is an independent digital studio founded by Marat Ulakaev. Sites, automation, and AI integration for the mid-market.",
+    "ECITech is an independent digital studio founded by Marat Ulakaev in Riyadh. Websites, automation and AI for mid-market businesses.",
   keywords: [
     "about ECITech",
     "Marat Ulakaev",

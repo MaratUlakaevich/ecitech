@@ -16,14 +16,14 @@ import type { Locale } from "@/lib/i18n";
 
 const T = {
   en: {
-    h2a: "Six recent projects.",
-    h2b: "Six different",
+    h2a: "Six projects live today,",
+    h2b: "in six different",
     h2c: " markets.",
     lead:
-      "Built by our team for a floral boutique, a perfume house, a B2B software product, a plastic surgeon, a construction firm in Saudi Arabia, and a cultural venue.",
-    bridgeA: "Each of these started as a site. ",
-    bridgeB: "The next layer",
-    bridgeC: " is the systems that run behind it.",
+      "We have launched projects for a floral boutique, a perfume house, a B2B software product, a medical clinic, a construction firm in Saudi Arabia, and a museum that hosts cultural events.",
+    bridgeA: "Every one of these projects started with a website. ",
+    bridgeB: "And the next layer",
+    bridgeC: " is the automation and systems that run behind it.",
     more: "See the three layers",
   },
   ar: {

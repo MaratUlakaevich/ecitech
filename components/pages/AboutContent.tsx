@@ -12,7 +12,7 @@ const T = {
     crumbs: ["Home", "Studio"],
     h1: ["An independent", "digital studio,", "intentionally small."],
     lead:
-      "ECITech is an independent digital studio based in Riyadh. We build sites, workflow automation, and AI integration for mid-market businesses, with three to five projects in flight at a time, all run personally by the founder.",
+      "ECITech is an independent digital studio based in Riyadh. We build websites, automate workflows and put AI to work for mid-market businesses, with three to five projects in flight at a time, all run personally by the founder.",
     noteA: "I’ve been writing code for a decade.",
     noteB: "I want to write it for fewer, better clients.",
     p1: "Before ECITech I shipped systems inside BCG Gamma, Juniper Networks, Cisco, and Google. The work was big and the calendars were rigid. I wanted to bring that engineering discipline somewhere smaller: close to the people who run the business, where a week of focused work visibly moves things.",

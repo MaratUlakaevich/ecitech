@@ -4,7 +4,7 @@ import IndustriesContent from "../../components/pages/IndustriesContent";
 export const metadata: Metadata = {
   title: "Industries — Where ECITech works",
   description:
-    "ECITech delivers boutique sites and AI integration for healthcare, real estate, construction, hospitality, retail, and cultural institutions.",
+    "Websites and AI for healthcare, real estate and construction, hospitality, retail, professional services, and personal brands.",
   keywords: [
     "industries served",
     "healthcare digital studio",
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Industries — ECITech",
     description:
-      "Boutique sites and AI integration for healthcare, real estate, construction, hospitality, retail, and cultural institutions.",
+      "Websites and AI for healthcare, real estate and construction, hospitality, retail, professional services, and personal brands.",
     url: "https://ecitech.online/industries",
     images: [
       {

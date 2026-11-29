@@ -35,9 +35,8 @@ const HeroSection: FC<{ locale?: Locale }> = ({ locale = "en" }) => {
             </>
           ) : (
             <>
-              Sites, automation,<br />
-              and the <span className="display-italic text-copper-500">agents</span><br />
-              that run them.
+              We build websites, automate the work,<br />
+              and run operations <span className="display-italic text-copper-500">with AI.</span>
             </>
           )}
         </h1>
@@ -45,7 +44,7 @@ const HeroSection: FC<{ locale?: Locale }> = ({ locale = "en" }) => {
         <p className="reveal reveal-1 max-w-[34rem] text-[19px] lg:text-[21px] leading-[1.55] text-ink-700 mb-10">
           {locale === "ar"
             ? "نعمل مع الشركات المتوسطة في السعودية والخليج، بقيادة مهندسين سبق أن بنوا أنظمة لدى BCG Gamma وJuniper وCisco وGoogle."
-            : "Websites, workflow automation, and AI agents for mid-market teams. Built by engineers who shipped for BCG Gamma, Juniper, Cisco, and Google."}
+            : "We work with mid-market companies across Saudi Arabia and the Gulf, led by engineers who have built systems at BCG Gamma, Juniper, Cisco, and Google."}
         </p>
 
         <div className="reveal reveal-2 flex flex-wrap items-center gap-x-10 gap-y-6">

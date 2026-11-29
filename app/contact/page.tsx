@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import ContactContent from "../../components/pages/ContactContent";
 
 export const metadata: Metadata = {
-  title: "Contact ECITech: book an intro call",
+  title: "Contact ECITech: book a discovery call",
   description:
     "Book a 30-minute intro call or write to the studio. We reply within 15 minutes, scope on the call, and quote within a week.",
   keywords: [
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: "Contact ECITech",
-    description: "Book a 30-minute intro call. We reply within 15 minutes.",
+    description: "Book a 30-minute discovery call. We reply within 15 minutes.",
     url: "https://ecitech.online/contact",
     images: [
       {
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     title: "Contact ECITech",
-    description: "Book a 30-minute intro call. Reply within 15 minutes.",
+    description: "Book a 30-minute discovery call. Reply within 15 minutes.",
     images: ["/img/og/default.png"],
   },
 };

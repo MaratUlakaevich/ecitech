@@ -28,7 +28,7 @@ const COPY = {
       slug: "audit",
       title: "AI Readiness Audit",
       body:
-        "Five days with one senior engineer. You get three pilots scoped with expected ROI, in a fifteen-page report written for the people who sign off.",
+        "Five days led by specialist engineers. You get three pilots scoped with expected ROI, in a fifteen-page report written for the people who sign off.",
       meta: ["5 days", "Fixed fee", "No obligation to continue"],
     },
     auditTitle: ["AI Readiness", "Audit"],
@@ -37,21 +37,21 @@ const COPY = {
         slug: "sites",
         title: "Sites",
         body:
-          "Custom Next.js websites for businesses that have outgrown templates. From a single landing page to a multilingual catalog, built to last beyond the launch.",
+          "We build custom Next.js websites for businesses that ready-made templates don’t suit. From a single landing page to a multilingual catalog, on a foundation that can carry growth after launch.",
         meta: ["2–10 weeks", "Next.js on Vercel", "English, Arabic, Russian"],
       },
       {
         slug: "automation",
         title: "Automation",
         body:
-          "Once the site is live, the operations layer: WhatsApp Business routing, HubSpot and Zoho CRM integration, portal lead intake, SEO retainers.",
+          "Once the site is live, we automate the work behind it: we route WhatsApp Business conversations, connect the site to HubSpot and Zoho CRM, take in leads from portals and online platforms, and run a monthly service that improves your search visibility.",
         meta: ["4–8 weeks", "WhatsApp, CRM, portals", "Retainer option"],
       },
       {
         slug: "integration",
-        title: "Integration",
+        title: "AI",
         body:
-          "AI agents, RAG knowledge systems, custom CRM workflows, client portals. The layer that turns a site into a working system and gives your team its hours back.",
+          "We build AI agents, a system that answers questions from your company’s documents (RAG), and custom CRM workflows. Your site becomes a working system and saves your team hours of work.",
         meta: ["6–16 weeks", "Agents, RAG, custom builds", "Bilingual delivery"],
       },
     ] as Tier[],
@@ -59,7 +59,7 @@ const COPY = {
       slug: "apps",
       title: "Web and mobile apps",
       body:
-        "Client portals, internal systems and apps for iOS and Android, run as a separate project. We ship a first working version that solves one real job, then grow it from what users actually do.",
+        "We build the apps and systems that help your team get its work done and make it easy for clients to deal with you: iOS and Android apps, client portals and internal systems, as a standalone project. We start with a first version that solves one real problem, launch it, then grow it around what its users actually do.",
       meta: ["8–20 weeks", "Web, iOS, Android", "Fixed price per project"],
     },
     appsLabel: "Alongside the layers",
@@ -67,13 +67,13 @@ const COPY = {
     entry: "Entry point, before the layers",
     auditCta: "How the audit works",
     tierCta: "See what's included",
-    h2a: "One trajectory.",
-    h2b: "Three layers",
+    h2a: "Three layers,",
+    h2b: "from website to AI",
     lead:
-      "Most studios stop at the site. We start there, then earn the right to automate it, then earn the right to make it intelligent. Each tier is fixed-scope and ships on its own; the ladder is optional, not pushed.",
+      "Most web development companies stop at delivering the website. We start there, then automate the operations behind it, then add AI wherever it brings clear value. Moving to the next layer is entirely optional, and the decision is yours.",
     footA: "Not sure which layer fits? ",
     footB: "Start with the audit.",
-    footC: " Five days, fixed fee, and you keep the plan whether or not you continue.",
+    footC: " Five days, fixed fee, and the plan stays in your hands whether or not you continue.",
   },
   ar: {
     audit: {

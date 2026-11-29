@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import ServicesContent from "../../components/pages/ServicesContent";
 
 export const metadata: Metadata = {
-  title: "Practice: sites, automation, and AI integration",
+  title: "Practice: sites, automation, and AI",
   description:
-    "ECITech ships sites, workflow automation, and AI integration as a single product ladder. One trajectory, three layers, fixed scope at each tier.",
+    "Websites, process automation and AI: three layers, each with a fixed scope.",
   keywords: [
     "Next.js development",
     "AI workflow automation",
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Practice — ECITech",
     description:
-      "Sites, then automation, then AI integration. One trajectory, three layers.",
+      "Three layers, from website to AI.",
     url: "https://ecitech.online/services",
     images: [
       {
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     title: "Practice — ECITech",
-    description: "Sites, automation, and AI integration. Fixed scope at each layer.",
+    description: "Websites, automation and AI. Fixed scope at each layer.",
     images: ["/img/og/default.png"],
   },
 };

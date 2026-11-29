@@ -14,13 +14,6 @@ import type { Locale } from "@/lib/i18n";
  * Small copper text uses --copper-light (6.2:1 on navy); the large
  * italic keeps --copper-warm.
  */
-const STEPS_EN = [
-  "You describe the part of the business that costs you the most time or money.",
-  "We tell you plainly whether AI is the right tool, or whether something simpler will do.",
-  "If it's a fit, we scope a five-day audit on the call. If not, we point you elsewhere.",
-  "No deck, no pitch. The price depends on the scope, and we name it before work starts.",
-];
-
 const FinalCTA: FC<{ locale?: Locale }> = ({ locale = "en" }) => {
   const ar = locale === "ar";
   const b = book(locale);
@@ -31,20 +24,20 @@ const FinalCTA: FC<{ locale?: Locale }> = ({ locale = "en" }) => {
       style={{ backgroundColor: "var(--ink-warm)", color: "var(--cream)" }}
     >
       <div className="max-w-[1480px] mx-auto px-5 sm:px-8 lg:px-14 py-24 lg:py-36">
-        <div className={`grid gap-14 lg:gap-20 items-end ${ar ? "" : "lg:grid-cols-[1fr_420px]"}`}>
+        <div>
           {/* Left — final statement */}
           <div>
             <h2
               className="display text-[44px] sm:text-[72px] lg:text-[104px] leading-[0.95] mb-12 lg:mb-16"
               style={{ color: "var(--cream)" }}
             >
-              {ar ? "هل تريدون معرفة" : "Five days."}<br />
-              {ar ? "الطبقة الأنسب" : "One senior engineer."}<br />
+              {ar ? "هل تريدون معرفة" : "Want to know"}<br />
+              {ar ? "الطبقة الأنسب" : "which layer fits"}<br />
               <span
                 className="display-italic"
                 style={{ color: "var(--copper-warm)" }}
               >
-                {ar ? "لشركتكم؟" : "A real plan."}
+                {ar ? "لشركتكم؟" : "your company?"}
               </span>
             </h2>
 
@@ -54,33 +47,6 @@ const FinalCTA: FC<{ locale?: Locale }> = ({ locale = "en" }) => {
             </Link>
           </div>
 
-          {/* Right — "What happens in the first call". English only: the Arabic copy drops it. */}
-          {!ar && (
-            <aside
-              className="border-t pt-10"
-              style={{ borderColor: "rgba(245, 239, 227, 0.3)" }}
-            >
-              <h3
-                className="mono-eyebrow mb-7"
-                style={{ color: "rgba(245, 239, 227, 0.72)" }}
-              >
-                What happens in the first call
-              </h3>
-              <ol className="space-y-5 text-[15px] leading-[1.6]">
-                {STEPS_EN.map((step, i) => (
-                  <li key={step} className="flex gap-4">
-                    <span
-                      className="numeral text-[22px] w-5 shrink-0"
-                      style={{ color: "var(--copper-light)" }}
-                    >
-                      {i + 1}
-                    </span>
-                    <span style={{ color: "rgba(245, 239, 227, 0.88)" }}>{step}</span>
-                  </li>
-                ))}
-              </ol>
-            </aside>
-          )}
         </div>
       </div>
     </section>
