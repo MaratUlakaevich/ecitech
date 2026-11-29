@@ -144,6 +144,13 @@ html[lang="ar"] .mono-eyebrow {
   text-transform: none;
 }
 
+/* Mono text (ticker, small labels): Plex Mono has no Arabic glyphs, and
+   letter-spacing would break the joins between Arabic letters. */
+html[lang="ar"] .font-mono {
+  font-family: var(--font-plex-arabic), "IBM Plex Sans Arabic", system-ui, sans-serif;
+  letter-spacing: 0;
+}
+
 /* Display headings break into even lines. */
 h1.display, h2.display, h3.display { text-wrap: balance; }
 

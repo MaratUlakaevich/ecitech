@@ -12,7 +12,7 @@ export const TELEGRAM = { handle: "@maratulakaev", href: "https://t.me/maratulak
 
 const BOOK = {
   en: { href: BOOK_HREF, label: BOOK_LABEL },
-  ar: { href: "/ar/contact#book", label: "احجز مكالمة تعريفية" },
+  ar: { href: "/ar/contact#book", label: "احجز مكالمة استكشافية" },
 } as const;
 
 export const book = (locale: Locale) => BOOK[locale];

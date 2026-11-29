@@ -49,7 +49,7 @@ const COPY = {
       { href: "/services#audit", label: "تقييم الجاهزية للذكاء الاصطناعي" },
       { href: "/services#sites", label: "المواقع الإلكترونية" },
       { href: "/services#automation", label: "الأتمتة" },
-      { href: "/services#integration", label: "التكامل" },
+      { href: "/services#integration", label: "الذكاء الاصطناعي" },
       { href: "/services/apps", label: "تطبيقات الويب والجوال" },
     ],
     studio: [

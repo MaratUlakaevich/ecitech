@@ -9,21 +9,21 @@ import FinalCTA from "@/components/FinalCTA";
 import EditorialFooter from "@/components/EditorialFooter";
 
 const description =
-  "ECITech استوديو رقمي مستقل في الرياض. نبني المواقع الإلكترونية وتطبيقات الويب والجوال وأتمتة سير العمل وتكامل الذكاء الاصطناعي للشركات المتوسطة. مهندسون عملوا مع BCG Gamma وJuniper Networks وCisco وGoogle.";
+  "ECITech استوديو رقمي مستقل في الرياض. نبني المواقع وتطبيقات الويب والجوال، ونؤتمت العمل، وندير العمليات بالذكاء الاصطناعي للشركات المتوسطة. مهندسون عملوا مع BCG Gamma وJuniper وCisco وGoogle.";
 
 export const metadata: Metadata = {
-  title: "ECITech — مواقع وتطبيقات وأتمتة وتكامل الذكاء الاصطناعي",
+  title: "ECITech — مواقع وتطبيقات وأتمتة وذكاء اصطناعي",
   description,
   alternates: { canonical: "https://ecitech.online/ar" },
   openGraph: {
-    title: "ECITech — مواقع وتطبيقات وأتمتة وتكامل الذكاء الاصطناعي",
+    title: "ECITech — مواقع وتطبيقات وأتمتة وذكاء اصطناعي",
     description,
     url: "https://ecitech.online/ar",
     locale: "ar_SA",
     images: [{ url: "/img/og/default.png", width: 1200, height: 630, alt: "ECITech" }],
   },
   twitter: {
-    title: "ECITech — مواقع وتطبيقات وأتمتة وتكامل الذكاء الاصطناعي",
+    title: "ECITech — مواقع وتطبيقات وأتمتة وذكاء اصطناعي",
     description,
     images: ["/img/og/default.png"],
   },

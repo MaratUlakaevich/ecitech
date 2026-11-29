@@ -45,27 +45,27 @@ const STEPS_EN: Step[] = [
 const STEPS_AR: Step[] = [
   {
     number: "1",
-    title: "التعريف",
+    title: "الاستكشاف",
     body:
-      "مكالمة مدتها 30 دقيقة. نكتشف ما الذي لا يعمل فعلًا، وهل الذكاء الاصطناعي هو الأداة المناسبة. وإن لم يكن كذلك، نقولها بصراحة.",
+      "مكالمة مدتها 30 دقيقة، نفهم خلالها احتياج شركتكم، وما يعيق عملها، وفرص النمو المتاحة لها، ثم نحدد الطبقة الأنسب لكم: موقع، أو أتمتة، أو ذكاء اصطناعي.",
   },
   {
     number: "2",
     title: "التنفيذ",
     body:
-      "نطاق ثابت، وسعر ثابت، وعرض أسبوعي لما أُنجز. يبني مارات المشروع بنفسه، أو مع متخصص واحد من شبكتنا عندما يحتاج المشروع ذلك.",
+      "نطاق عمل محدد وسعر ثابت، مع عرض توضيحي أسبوعي لما أُنجز. يتولى تنفيذ المشروع مهندسون متخصصون.",
   },
   {
     number: "3",
     title: "الإطلاق",
     body:
-      "نطلق النظام على Vercel، ونسلّمكم كل الصلاحيات، وندرّب الفريق الذي سيعمل عليه بعد انتهاء المشروع.",
+      "نطلق النظام على Vercel، ونسلّمكم جميع الصلاحيات، وندرّب فريقكم على استخدامه بعد انتهاء المشروع.",
   },
   {
     number: "4",
     title: "التشغيل",
     body:
-      "اختياري. اشتراك شهري بسيط لمن يفضّل ألّا ينشغل بالاستضافة والتعديلات وإصدار نموذج الذكاء الاصطناعي القادم.",
+      "خدمة اختيارية باشتراك شهري، لمن يفضّل ألا ينشغل بالاستضافة والتعديلات ومواكبة التحديثات الجديدة للذكاء الاصطناعي.",
   },
 ];
 
@@ -80,12 +80,12 @@ const ProcessSection: FC<{ locale?: Locale }> = ({ locale = "en" }) => {
       <div className="max-w-[1480px] mx-auto px-5 sm:px-8 lg:px-14 py-20 lg:py-32">
         <div className="grid lg:grid-cols-[1fr_600px] gap-8 lg:gap-14 mb-14 lg:mb-20 items-end">
           <h2 className="display text-[40px] sm:text-[60px] lg:text-[80px] text-ink-900 leading-[0.95]">
-            {ar ? "أربع خطوات." : "Four steps."}<br />
-            {ar ? "بالترتيب نفسه في كل مرة." : "Same order every time."}
+            {ar ? "أربع خطوات واضحة،" : "Four steps."}<br />
+            {ar ? "نضعها بين أيديكم قبل أن يبدأ العمل." : "Same order every time."}
           </h2>
           <p className="text-[17px] lg:text-[18px] leading-[1.65] text-ink-700 max-w-reading">
             {ar
-              ? "بلا ورش عمل مطوّلة ولا عروض تقديمية. كل مشروع يمر بالخطوات الأربع نفسها وبالترتيب نفسه، ولا يتغير إلا حجم العمل داخل كل خطوة."
+              ? "بلا ورش عمل مطوّلة ولا عروض تقديمية. المسار ثابت في كل مشروع، ولا يتغير فيه إلا حجم العمل داخل كل خطوة."
               : "No discovery workshops, no pitch decks. Every engagement follows the same four steps in the same order. Only the scope inside each one changes."}
           </p>
         </div>
@@ -135,7 +135,7 @@ const ProcessSection: FC<{ locale?: Locale }> = ({ locale = "en" }) => {
             <p className="display text-[28px] sm:text-[36px] lg:text-[44px] leading-[1.12] text-ink-900">
               {ar ? (
                 <>
-                  نحن لا <span className="display-italic text-copper-500">«نضيف الذكاء الاصطناعي»</span> إلى أعمالكم. نحن نرفع عن فريقكم الأعمال المتكررة التي تستهلك أسبوعه.
+                  نحن لا <span className="display-italic text-copper-500">«نضيف الذكاء الاصطناعي»</span> إلى أعمالكم لمجرد مواكبته، بل نخفف عن فريقكم الأعمال المتكررة التي تستهلك وقته كل أسبوع.
                 </>
               ) : (
                 <>
@@ -147,7 +147,7 @@ const ProcessSection: FC<{ locale?: Locale }> = ({ locale = "en" }) => {
           <div className="brass-rule mt-10 mb-6 max-w-md"></div>
           <p className="text-[16px] leading-[1.7] text-ink-700 max-w-reading">
             {ar
-              ? "الأدوات اليوم متاحة للجميع، أما حسن الاختيار فليس كذلك: أيّ ثلاثين بالمئة من العمل تستحق الأتمتة، وأيّ سبعين بالمئة يجب أن تبقى كما هي."
+              ? "الأدوات اليوم متاحة للجميع، أما حسن الاختيار فليس كذلك: أن تعرف أي ثلاثين بالمئة من العمل تستحق الأتمتة، وأي سبعين بالمئة يجب أن تبقى كما هي."
               : "The tools are a commodity now. The judgement is not: which thirty per cent of a business to automate, and which seventy per cent to leave alone."}
           </p>
           <figcaption className="mt-6 flex items-center gap-3 text-[14px] text-ink-500">

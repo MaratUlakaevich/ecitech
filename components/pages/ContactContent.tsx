@@ -38,7 +38,7 @@ const T = {
     h1c: " أكثر من غيره.",
     lead:
       "اختاروا موعدًا لمكالمة مدتها ثلاثون دقيقة، أو اكتبوا بضعة أسطر أدناه. في الحالتين ستصلكم إجابتنا خلال 15 دقيقة. وإن لم نكن الخيار المناسب، سنقول ذلك ونرشدكم إلى من يناسبكم.",
-    bookH: "احجزوا مكالمة تعريفية مدتها 30 دقيقة.",
+    bookH: "احجزوا مكالمة استكشافية مدتها 30 دقيقة.",
     bookP:
       "بلا عروض تقديمية ولا محاولات بيع. نناقش المشكلة ونقرر معًا هل الخطوة التالية تقييم لمدة خمسة أيام أم وداع لطيف.",
     writeH: "أو اكتبوا لنا بضعة أسطر.",
@@ -126,7 +126,7 @@ export default function ContactContent({ locale }: { locale: Locale }) {
                     rel="noopener noreferrer"
                     className="inline-flex items-center min-h-11 text-ink-900 hover:text-copper-ink transition-colors text-[16px]"
                   >
-                    {TELEGRAM.handle}
+                    <bdi dir="ltr">{TELEGRAM.handle}</bdi>
                   </a>
                 </li>
                 <li>

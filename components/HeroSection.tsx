@@ -30,9 +30,8 @@ const HeroSection: FC<{ locale?: Locale }> = ({ locale = "en" }) => {
         >
           {locale === "ar" ? (
             <>
-              مواقع وأتمتة،<br />
-              و<span className="display-italic text-copper-500">وكلاء ذكاء اصطناعي</span><br />
-              يديرونها.
+              نبني المواقع، ونؤتمت العمل،<br />
+              وندير العمليات <span className="display-italic text-copper-500">بالذكاء الاصطناعي.</span>
             </>
           ) : (
             <>
@@ -45,7 +44,7 @@ const HeroSection: FC<{ locale?: Locale }> = ({ locale = "en" }) => {
 
         <p className="reveal reveal-1 max-w-[34rem] text-[19px] lg:text-[21px] leading-[1.55] text-ink-700 mb-10">
           {locale === "ar"
-            ? "مواقع إلكترونية وأتمتة لسير العمل ووكلاء ذكاء اصطناعي للشركات المتوسطة. ينفّذها مهندسون عملوا مع BCG Gamma وJuniper وCisco وGoogle."
+            ? "نعمل مع الشركات المتوسطة في السعودية والخليج، بقيادة مهندسين سبق أن بنوا أنظمة لدى BCG Gamma وJuniper وCisco وGoogle."
             : "Websites, workflow automation, and AI agents for mid-market teams. Built by engineers who shipped for BCG Gamma, Juniper, Cisco, and Google."}
         </p>
 

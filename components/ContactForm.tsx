@@ -580,7 +580,7 @@ const ContactForm: FC<{ locale?: Locale }> = ({ locale = "en" }) => {
         </div>
 
         {/* Honeypot for bots: hidden from people and screen readers. */}
-        <div aria-hidden="true" className="absolute -left-[9999px] w-px h-px overflow-hidden">
+        <div aria-hidden="true" className="absolute w-px h-px overflow-hidden [clip-path:inset(50%)]">
           <label>
             Website
             <input type="text" name="website" tabIndex={-1} autoComplete="off" defaultValue="" />

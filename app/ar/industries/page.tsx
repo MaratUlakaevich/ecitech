@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import IndustriesContent from "@/components/pages/IndustriesContent";
 
 const description =
-  "مواقع وتكامل الذكاء الاصطناعي للرعاية الصحية، والعقارات والمقاولات، والضيافة، والتجزئة، والخدمات المهنية، والعلامات الشخصية.";
+  "مواقع وذكاء اصطناعي للرعاية الصحية، والعقارات والمقاولات، والضيافة، والتجزئة، والخدمات المهنية، والعلامات الشخصية.";
 
 export const metadata: Metadata = {
   title: "القطاعات — ECITech",

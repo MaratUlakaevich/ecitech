@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import AboutContent from "@/components/pages/AboutContent";
 
 const description =
-  "ECITech استوديو رقمي مستقل أسسه مارات أولاكاييف في الرياض. مواقع وأتمتة وتكامل الذكاء الاصطناعي للشركات المتوسطة.";
+  "ECITech استوديو رقمي مستقل أسسه مارات أولاكاييف في الرياض. مواقع وأتمتة وذكاء اصطناعي للشركات المتوسطة.";
 
 export const metadata: Metadata = {
   title: "عن الاستوديو — ECITech",
